@@ -1,0 +1,7 @@
+{
+  "tests/test_rules_consistency.py::test_named_repo_paths_exist[AGENTS.md]": true,
+  "tests/test_rules_consistency.py::test_named_repo_paths_exist[README.md]": true,
+  "tests/test_rules_consistency.py::test_start_command_is_gone": true,
+  "tests/test_rules_consistency.py::test_no_personal_data_or_secrets": true,
+  "tests/test_rules_consistency.py::test_readme_lists_every_file_once_with_correct_counts": true
+}
